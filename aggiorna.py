@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Crea tv-italia.m3u: canali italiani in ordine, senza doppioni.
 
-Per ogni canale usa, nell'ordine:
+Se in canali.json un canale ha "url", usa quello. Altrimenti, nell'ordine:
 1. la lista Free-TV/IPTV
 2. la lista iptv-org, ma solo se il video arriva dal server di un editore
 3. l'ultimo indirizzo buono gia' salvato
@@ -128,11 +128,12 @@ def main():
         with open(file_canali, "w", encoding="utf-8") as f:
             f.write("[\n" + ",\n".join("  " + json.dumps(c, ensure_ascii=False) for c in canali) + "\n]\n")
 
-    righe, conta = [f'#EXTM3U x-tvg-url="{GUIDA}"'], {"lista 1": 0, "lista 2": 0, "salvato": 0}
+    righe, conta = [f'#EXTM3U x-tvg-url="{GUIDA}"'], {"lista 1": 0, "lista 2": 0, "salvato": 0, "a mano": 0}
     for c in canali:
         n, chiave = str(c["numero"]), norma(c["nome"])
-        url, da = None, None
-        for a, nome, u in uno:
+        # "url" scritto a mano in canali.json: vince su tutto
+        url, da = (c["url"], "a mano") if c.get("url") else (None, None)
+        for a, nome, u in uno if not url else []:
             if norma(nome) == chiave and valido(u):
                 url, da = u, "lista 1"
                 break

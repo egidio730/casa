@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "17 4 * * *"
   workflow_dispatch:
+  push:
+    paths: [canali.json]
 permissions:
   contents: write
 concurrency: aggiorna

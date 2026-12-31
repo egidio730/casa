@@ -14,3 +14,11 @@ Se non lo trova, tiene l'ultimo indirizzo salvato.
 - `aggiorna.py`: crea la lista.
 
 Contiene solo indirizzi di canali gratuiti, nessun video. Non è un progetto degli editori.
+
+## Cambiare un canale a mano
+
+In `canali.json` aggiungi `"url"` alla riga del canale, per esempio:
+
+    {"numero": 7, "nome": "La7", ..., "url": "https://indirizzo-nuovo/playlist.m3u8"}
+
+Quell'indirizzo ha la precedenza e non viene sovrascritto. Togli `"url"` per tornare all'aggiornamento automatico.
