@@ -1,6 +1,6 @@
 # Canali per categoria
 
-✅ risponde · 🔁 risponde con un indirizzo alternativo · 🔒 rifiuta il controllo fatto dall'estero, dall'Italia può funzionare · ❌ non risponde
+✅ risponde · 🔁 risponde con un indirizzo alternativo · 🔒 visibile solo dall'Italia, il controllo parte dall'estero e non può verificarlo · ❌ non ha risposto, probabilmente è spento
 
 - [Principali](#principali) (9)
 - [Locali e altri](#locali-e-altri) (321)
@@ -14,16 +14,16 @@
 - [Film](#film) (29)
 - [Serie e show](#serie-e-show) (43)
 - [Cartoni e ragazzi](#cartoni-e-ragazzi) (28)
-- [Documentari e attualità](#documentari-e-attualit) (16)
+- [Documentari e attualità](#documentari-e-attualità) (16)
 - [Sport e motori](#sport-e-motori) (17)
 
 ## Principali
 
 | Numero | Canale | Stato |
 |---|---|---|
-| 1 | Rai 1 | ❌ |
-| 2 | Rai 2 | ❌ |
-| 3 | Rai 3 | ❌ |
+| 1 | Rai 1 | 🔒 |
+| 2 | Rai 2 | 🔒 |
+| 3 | Rai 3 | 🔒 |
 | 4 | Rete 4 | 🔒 |
 | 5 | Canale 5 | 🔒 |
 | 6 | Italia 1 | 🔒 |
@@ -46,7 +46,7 @@
 | 89 | Senato TV | ✅ |
 | 90 | Camera dei Deputati | ✅ |
 | 183 | Tele Golfo RTG | ✅ |
-| 202 | Rai Radio 2 Visual Radio | ❌ |
+| 202 | Rai Radio 2 Visual Radio | 🔒 |
 | 210 | Rai 4K | 🔒 |
 | 236 | MAN-GA | ✅ |
 | 246 | Radio24-IlSole24OreTV | ✅ |
@@ -56,7 +56,7 @@
 | 507 | Class CNBC | ✅ |
 | 701 | UniNettuno University TV | ✅ |
 | 1001 | Peer TV Südtirol | ✅ |
-| 1003 | Sportitalia SOLOCALCIO | 🔁 |
+| 1003 | Sportitalia SOLOCALCIO | ✅ |
 | 1004 | 111 Tv | ✅ |
 | 1005 | 12 Tv Parma | ✅ |
 | 1006 | 4 You Tv | ✅ |
@@ -239,7 +239,7 @@
 | 1216 | Tele Estense | ❌ |
 | 1217 | Tele Foggia | ✅ |
 | 1218 | Tele Friuli | ✅ |
-| 1219 | Tele Gela | ❌ |
+| 1219 | Tele Gela | ✅ |
 | 1220 | Tele Ischia | ✅ |
 | 1221 | Tele Jonio | ✅ |
 | 1222 | Tele Lacco Ameno | ❌ |
@@ -362,11 +362,11 @@
 | Numero | Canale | Stato |
 |---|---|---|
 | 20 | 20 Mediaset | 🔒 |
-| 21 | Rai 4 | ❌ |
+| 21 | Rai 4 | 🔒 |
 | 22 | Iris | 🔒 |
-| 23 | Rai 5 | ❌ |
-| 24 | Rai Movie | ❌ |
-| 25 | Rai Premium | ❌ |
+| 23 | Rai 5 | 🔒 |
+| 24 | Rai Movie | 🔒 |
+| 25 | Rai Premium | 🔒 |
 | 26 | Cielo | 🔒 |
 | 27 | 27 Twentyseven | 🔒 |
 | 28 | TV 2000 | ✅ |
@@ -381,10 +381,10 @@
 | 39 | Top Crime | 🔒 |
 | 49 | Italia 2 | 🔒 |
 | 52 | DMAX | ✅ |
-| 54 | Rai Storia | ❌ |
+| 54 | Rai Storia | 🔒 |
 | 55 | Mediaset Extra | 🔒 |
 | 56 | HGTV – Home & Garden Tv | ✅ |
-| 57 | Rai Scuola | ❌ |
+| 57 | Rai Scuola | 🔒 |
 | 59 | Turbo | ✅ |
 | 61 | Travel TV | ✅ |
 | 62 | Donna TV | ✅ |
@@ -419,8 +419,8 @@
 | Numero | Canale | Stato |
 |---|---|---|
 | 40 | BOING | 🔒 |
-| 42 | Rai Gulp | ❌ |
-| 43 | Rai YoYo | ❌ |
+| 42 | Rai Gulp | 🔒 |
+| 43 | Rai YoYo | 🔒 |
 | 46 | Cartoonito | 🔒 |
 | 47 | Super! | ✅ |
 
@@ -436,7 +436,7 @@
 
 | Numero | Canale | Stato |
 |---|---|---|
-| 58 | Rai Sport | ❌ |
+| 58 | Rai Sport | 🔒 |
 | 60 | Sportitalia Plus | ✅ |
 | 64 | SuperTennis | 🔒 |
 
@@ -490,29 +490,29 @@
 
 | Numero | Canale | Stato |
 |---|---|---|
-| 2001 | Rai 3 TGR Valle d'Aosta | ❌ |
-| 2002 | Rai 3 TGR Piemonte | ❌ |
-| 2003 | Rai 3 TGR Liguria | ❌ |
-| 2004 | Rai 3 TGR Lombardia | ❌ |
-| 2005 | Rai 3 TGR Veneto | ❌ |
+| 2001 | Rai 3 TGR Valle d'Aosta | 🔒 |
+| 2002 | Rai 3 TGR Piemonte | 🔒 |
+| 2003 | Rai 3 TGR Liguria | 🔒 |
+| 2004 | Rai 3 TGR Lombardia | 🔒 |
+| 2005 | Rai 3 TGR Veneto | 🔒 |
 | 2006 | Rai 3 TGR Bolzano | ✅ |
 | 2007 | Rai 3 TGR Trento | ✅ |
 | 2008 | Rai 3 TGR Südtirol HD | ✅ |
 | 2009 | Rai 3 TGR Friuli Venezia Giulia | ✅ |
 | 2010 | Rai 3 TGR Furlanija Krajina | ✅ |
-| 2011 | Rai 3 TGR Emilia-Romagna | ❌ |
-| 2012 | Rai 3 TGR Toscana | ❌ |
-| 2013 | Rai 3 TGR Marche | ❌ |
-| 2014 | Rai 3 TGR Umbria | ❌ |
-| 2015 | Rai 3 TGR Lazio | ❌ |
-| 2016 | Rai 3 TGR Abruzzo | ❌ |
-| 2017 | Rai 3 TGR Molise | ❌ |
-| 2018 | Rai 3 TGR Campania | ❌ |
-| 2019 | Rai 3 TGR Puglia | ❌ |
-| 2020 | Rai 3 TGR Basilicata | ❌ |
-| 2021 | Rai 3 TGR Calabria | ❌ |
-| 2022 | Rai 3 TGR Sardegna | ❌ |
-| 2023 | Rai 3 TGR Sicilia | ❌ |
+| 2011 | Rai 3 TGR Emilia-Romagna | 🔒 |
+| 2012 | Rai 3 TGR Toscana | 🔒 |
+| 2013 | Rai 3 TGR Marche | 🔒 |
+| 2014 | Rai 3 TGR Umbria | 🔒 |
+| 2015 | Rai 3 TGR Lazio | 🔒 |
+| 2016 | Rai 3 TGR Abruzzo | 🔒 |
+| 2017 | Rai 3 TGR Molise | 🔒 |
+| 2018 | Rai 3 TGR Campania | 🔒 |
+| 2019 | Rai 3 TGR Puglia | 🔒 |
+| 2020 | Rai 3 TGR Basilicata | 🔒 |
+| 2021 | Rai 3 TGR Calabria | 🔒 |
+| 2022 | Rai 3 TGR Sardegna | 🔒 |
+| 2023 | Rai 3 TGR Sicilia | 🔒 |
 
 ## Film
 
@@ -531,7 +531,7 @@
 | 3011 | Cinema Segreto | ❌ |
 | 3012 | Bizzarro Movies | ❌ |
 | 3013 | Risate all'italiana | ❌ |
-| 3014 | Shorts | ❌ |
+| 3014 | Shorts | 🔒 |
 | 3015 | Film | ✅ |
 | 3016 | Film Azione | ✅ |
 | 3017 | Film Thriller | ✅ |
@@ -654,7 +654,7 @@
 
 | Numero | Canale | Stato |
 |---|---|---|
-| 3117 | Sportitalia LIVE24 | ❌ |
+| 3117 | Sportitalia LIVE24 | 🔒 |
 | 3118 | Sport2U | ✅ |
 | 3119 | The Boat Show | ❌ |
 | 3120 | Motor1TV | ❌ |
