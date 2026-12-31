@@ -10,7 +10,7 @@
 - [Notizie](#notizie) (3)
 - [Sport](#sport) (3)
 - [Radio](#radio) (41)
-- [TGR regionali](#tgr-regionali) (23)
+- [TGR regionali](#tgr-regionali) (1)
 - [Film](#film) (29)
 - [Serie e show](#serie-e-show) (43)
 - [Cartoni e ragazzi](#cartoni-e-ragazzi) (28)
@@ -59,7 +59,7 @@
 | 1003 | Sportitalia SOLOCALCIO | 🔒 |
 | 1004 | 111 Tv | ✅ |
 | 1005 | 12 Tv Parma | ✅ |
-| 1006 | 4 You Tv | ❔ |
+| 1006 | 4 You Tv | ✅ |
 | 1007 | AB Channel | ❌ |
 | 1008 | Abc Tv | ❌ |
 | 1009 | Alpauno | ✅ |
@@ -234,7 +234,7 @@
 | 1211 | Tele Boario | ✅ |
 | 1212 | Tele Bruzzano | ✅ |
 | 1213 | Tele Chiara | ✅ |
-| 1214 | Tele Club Italia | ✅ |
+| 1214 | Tele Club Italia | 🔒 |
 | 1215 | Tele Cupole | ✅ |
 | 1216 | Tele Estense | ❔ |
 | 1217 | Tele Foggia | ✅ |
@@ -490,29 +490,7 @@
 
 | Numero | Canale | Stato |
 |---|---|---|
-| 2001 | Rai 3 TGR Valle d'Aosta | 🔒 |
 | 2002 | Rai 3 TGR Piemonte | 🔒 |
-| 2003 | Rai 3 TGR Liguria | 🔒 |
-| 2004 | Rai 3 TGR Lombardia | 🔒 |
-| 2005 | Rai 3 TGR Veneto | 🔒 |
-| 2006 | Rai 3 TGR Bolzano | ✅ |
-| 2007 | Rai 3 TGR Trento | ✅ |
-| 2008 | Rai 3 TGR Südtirol HD | ✅ |
-| 2009 | Rai 3 TGR Friuli Venezia Giulia | ✅ |
-| 2010 | Rai 3 TGR Furlanija Krajina | ✅ |
-| 2011 | Rai 3 TGR Emilia-Romagna | 🔒 |
-| 2012 | Rai 3 TGR Toscana | 🔒 |
-| 2013 | Rai 3 TGR Marche | 🔒 |
-| 2014 | Rai 3 TGR Umbria | 🔒 |
-| 2015 | Rai 3 TGR Lazio | 🔒 |
-| 2016 | Rai 3 TGR Abruzzo | 🔒 |
-| 2017 | Rai 3 TGR Molise | 🔒 |
-| 2018 | Rai 3 TGR Campania | 🔒 |
-| 2019 | Rai 3 TGR Puglia | 🔒 |
-| 2020 | Rai 3 TGR Basilicata | 🔒 |
-| 2021 | Rai 3 TGR Calabria | 🔒 |
-| 2022 | Rai 3 TGR Sardegna | 🔒 |
-| 2023 | Rai 3 TGR Sicilia | 🔒 |
 
 ## Film
 
@@ -653,7 +631,7 @@
 
 | Numero | Canale | Stato |
 |---|---|---|
-| 3117 | Sportitalia LIVE24 | 🔒 |
+| 3117 | Sportitalia LIVE24 | ❌ |
 | 3118 | Sport2U | ✅ |
 | 3119 | The Boat Show | ❌ |
 | 3120 | Motor1TV | ❌ |
