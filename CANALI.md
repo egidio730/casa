@@ -15,7 +15,6 @@
 - [Serie e show](#serie-e-show) (43)
 - [Cartoni e ragazzi](#cartoni-e-ragazzi) (28)
 - [Documentari e attualità](#documentari-e-attualità) (15)
-- [Sport e motori](#sport-e-motori) (17)
 
 ## Principali
 
@@ -626,25 +625,3 @@
 | 3114 | Viaggi | ✅ |
 | 3115 | House of Docs | ✅ |
 | 3116 | Le vite degli altri | ✅ |
-
-## Sport e motori
-
-| Numero | Canale | Stato |
-|---|---|---|
-| 3117 | Sportitalia LIVE24 | ❌ |
-| 3118 | Sport2U | ✅ |
-| 3119 | The Boat Show | ❌ |
-| 3120 | Motor1TV | ❌ |
-| 3121 | SportOutdoor.tv | ✅ |
-| 3122 | Italian Fishing TV | 🔁 |
-| 3123 | FUEL TV | ❌ |
-| 3124 | Car Chase | ✅ |
-| 3125 | Monster Jam | ✅ |
-| 3126 | Top Gear | ✅ |
-| 3127 | Pimp My Ride | ✅ |
-| 3128 | World poker tour | ✅ |
-| 3129 | PFL MMA | ✅ |
-| 3130 | Robot Wars by MECH+ | ✅ |
-| 3131 | Ultimate Classic Wrestling | ✅ |
-| 3132 | Unbeaten Sports | ✅ |
-| 3133 | Sport | ✅ |
