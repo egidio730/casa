@@ -8,7 +8,7 @@ Se in canali.json un canale ha "url", usa quello. Altrimenti, nell'ordine:
 
 I canali nuovi della prima lista vengono aggiunti in fondo a canali.json.
 """
-import json, os, re, sys, urllib.error, urllib.request
+import json, os, re, socket, sys, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlparse
 
@@ -86,8 +86,8 @@ def apri(url):
 
 
 def prova(url):
-    """ok = risponde e ha video; bloccato = rifiuta (forse perche' siamo all'estero); morto = non c'e' piu'."""
-    esito = "morto"
+    """ok = risponde e ha video; bloccato = rifiuta (forse perche' siamo all'estero); morto = indirizzo sparito; incerto = altro."""
+    esito = "incerto"
     for _ in range(2):
         try:
             finale, testo = apri(url)
@@ -104,6 +104,11 @@ def prova(url):
         except urllib.error.HTTPError as e:
             if e.code in (401, 403, 451):
                 esito = "bloccato"
+            elif e.code in (404, 410):
+                esito = "morto"
+        except urllib.error.URLError as e:
+            if isinstance(e.reason, socket.gaierror):
+                esito = "morto"
         except Exception:
             pass
     return esito
@@ -156,13 +161,13 @@ def aggiungi_nuovi(canali, voci):
 
 
 def scrivi_stato(scelti):
-    segni = {"ok": "✅", "ok (variante)": "🔁", "bloccato": "🔒", "morto": "❌"}
+    segni = {"ok": "✅", "ok (variante)": "🔁", "bloccato": "🔒", "incerto": "❔", "morto": "❌"}
     gruppi = {}
     for c, _, esito in scelti:
         gruppi.setdefault(c["gruppo"], []).append((c, esito))
     t = ["# Canali per categoria", "",
          "✅ risponde · 🔁 risponde con un indirizzo alternativo · 🔒 visibile solo dall'Italia, "
-         "il controllo parte dall'estero e non può verificarlo · ❌ non ha risposto, probabilmente è spento", ""]
+         "il controllo parte dall'estero e non può verificarlo · ❔ non ha risposto al controllo, da provare · ❌ indirizzo sparito", ""]
     t += [f"- [{g}](#{re.sub(r'[^\w -]', '', g.lower()).replace(' ', '-')}) ({len(v)})" for g, v in gruppi.items()]
     for g, v in gruppi.items():
         t += ["", f"## {g}", "", "| Numero | Canale | Stato |", "|---|---|---|"]
@@ -233,10 +238,10 @@ def main():
         def controlla(voce):
             c, url, _ = voce
             voce[2] = prova(url)
-            if voce[2] == "morto" and (url in solo_italia or c["gruppo"] == "TGR regionali"
+            if voce[2] in ("morto", "incerto") and (url in solo_italia or c["gruppo"] == "TGR regionali"
                                        or nel_dominio(urlparse(url).hostname or "", EDITORI)):
                 voce[2] = "bloccato"
-            if voce[2] == "morto" and not c.get("url"):
+            if voce[2] in ("morto", "incerto") and not c.get("url"):
                 for v in cerca_varianti(c["nome"], (margraz, openit, due)):
                     if v != url and prova(v) == "ok":
                         voce[1], voce[2] = v, "ok (variante)"

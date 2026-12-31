@@ -544,7 +544,7 @@
   {"numero": 3104, "nome": "Humanity Documentari", "gruppo": "Documentari e attualità", "id": "", "logo": "https://i.imgur.com/4gwdyar.png"},
   {"numero": 3105, "nome": "Fashion TV", "gruppo": "Documentari e attualità", "id": "FashionTVEurope.fr", "logo": "https://i.imgur.com/KT3zgc1.png"},
   {"numero": 3106, "nome": "Forensic Files", "gruppo": "Documentari e attualità", "id": "", "logo": "https://i.imgur.com/hF5maH7.png"},
-  {"numero": 3107, "nome": "Euronews", "gruppo": "Documentari e attualità", "id": "", "logo": "https://i.imgur.com/Zpf2ykM.png"},
+  {"numero": 3107, "nome": "Euronews", "gruppo": "Documentari e attualità", "id": "", "logo": "https://i.imgur.com/Zpf2ykM.png", "nascosto": true},
   {"numero": 3108, "nome": "CBS News", "gruppo": "Documentari e attualità", "id": "", "logo": "https://i.imgur.com/ApsK6Eq.png"},
   {"numero": 3109, "nome": "Cucina", "gruppo": "Documentari e attualità", "id": "PlutoTVCucinaItaly.it", "logo": "https://i.imgur.com/KsOhaOn.png"},
   {"numero": 3110, "nome": "Real life", "gruppo": "Documentari e attualità", "id": "PlutoTVRealLifeItaly.it", "logo": "https://i.imgur.com/FpwqJYw.png"},
