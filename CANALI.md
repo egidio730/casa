@@ -56,7 +56,7 @@
 | 507 | Class CNBC | ✅ |
 | 701 | UniNettuno University TV | ✅ |
 | 1001 | Peer TV Südtirol | ✅ |
-| 1003 | Sportitalia SOLOCALCIO | ✅ |
+| 1003 | Sportitalia SOLOCALCIO | 🔒 |
 | 1004 | 111 Tv | ✅ |
 | 1005 | 12 Tv Parma | ✅ |
 | 1006 | 4 You Tv | ❔ |
@@ -130,7 +130,7 @@
 | 1074 | Icaro Tv Rimini | ✅ |
 | 1075 | Idea Plus | ❔ |
 | 1076 | Italia 2 Tv | ✅ |
-| 1077 | Italia 7 | ❔ |
+| 1077 | Italia 7 | ❌ |
 | 1078 | Italia 8 Prestige | ❌ |
 | 1079 | Italia Channel | ❌ |
 | 1080 | Iunior Tv | ✅ |
@@ -141,7 +141,7 @@
 | 1085 | Lab Tv | ✅ |
 | 1086 | LaC News 24 | ✅ |
 | 1087 | LaC Tv Calabria | ✅ |
-| 1088 | Lazio Tv | ❔ |
+| 1088 | Lazio Tv | ✅ |
 | 1089 | Le Cronache Lucane Tv | ✅ |
 | 1090 | Lira Tv | ✅ |
 | 1091 | Lombardia Tv | ✅ |
@@ -234,12 +234,12 @@
 | 1211 | Tele Boario | ✅ |
 | 1212 | Tele Bruzzano | ✅ |
 | 1213 | Tele Chiara | ✅ |
-| 1214 | Tele Club Italia | 🔒 |
+| 1214 | Tele Club Italia | ✅ |
 | 1215 | Tele Cupole | ✅ |
 | 1216 | Tele Estense | ❔ |
 | 1217 | Tele Foggia | ✅ |
 | 1218 | Tele Friuli | ✅ |
-| 1219 | Tele Gela | ✅ |
+| 1219 | Tele Gela | ❔ |
 | 1220 | Tele Ischia | ✅ |
 | 1221 | Tele Jonio | ✅ |
 | 1222 | Tele Lacco Ameno | ❌ |
