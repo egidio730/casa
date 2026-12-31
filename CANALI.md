@@ -56,7 +56,7 @@
 | 507 | Class CNBC | ✅ |
 | 701 | UniNettuno University TV | ✅ |
 | 1001 | Peer TV Südtirol | ✅ |
-| 1003 | Sportitalia SOLOCALCIO | 🔒 |
+| 1003 | Sportitalia SOLOCALCIO | ✅ |
 | 1004 | 111 Tv | ✅ |
 | 1005 | 12 Tv Parma | ✅ |
 | 1006 | 4 You Tv | ✅ |
@@ -188,7 +188,7 @@
 | 1164 | Rei Tv | ❌ |
 | 1165 | Rete 55 | ✅ |
 | 1166 | Rete 7 Tv | ✅ |
-| 1167 | Rete 8 Sport | ❔ |
+| 1167 | Rete 8 Sport | ✅ |
 | 1168 | Rete 8 | ✅ |
 | 1169 | Rete Biella Tv | ✅ |
 | 1170 | Rete Mia | ✅ |
@@ -653,7 +653,7 @@
 
 | Numero | Canale | Stato |
 |---|---|---|
-| 3117 | Sportitalia LIVE24 | ❔ |
+| 3117 | Sportitalia LIVE24 | 🔒 |
 | 3118 | Sport2U | ✅ |
 | 3119 | The Boat Show | ❌ |
 | 3120 | Motor1TV | ❌ |
