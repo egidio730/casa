@@ -161,9 +161,9 @@ def scrivi_stato(scelti):
     for c, _, esito in scelti:
         gruppi.setdefault(c["gruppo"], []).append((c, esito))
     t = ["# Canali per categoria", "",
-         "✅ risponde · 🔁 risponde con un indirizzo alternativo · 🔒 rifiuta il controllo fatto dall'estero, "
-         "dall'Italia può funzionare · ❌ non risponde", ""]
-    t += [f"- [{g}](#{re.sub(r'[^a-z0-9 -]', '', g.lower()).replace(' ', '-')}) ({len(v)})" for g, v in gruppi.items()]
+         "✅ risponde · 🔁 risponde con un indirizzo alternativo · 🔒 visibile solo dall'Italia, "
+         "il controllo parte dall'estero e non può verificarlo · ❌ non ha risposto, probabilmente è spento", ""]
+    t += [f"- [{g}](#{re.sub(r'[^\w -]', '', g.lower()).replace(' ', '-')}) ({len(v)})" for g, v in gruppi.items()]
     for g, v in gruppi.items():
         t += ["", f"## {g}", "", "| Numero | Canale | Stato |", "|---|---|---|"]
         t += [f"| {c['numero']} | {c['nome']} | {segni[e]} |" for c, e in v]
@@ -186,7 +186,9 @@ def main():
         for a, _, u in leggi(open(USCITA, encoding="utf-8").read()):
             vecchi[a.get("tvg-chno")] = u
     uno, due = scarica(FONTE_1), scarica(FONTE_2)
-    film = [(a, pulisci(n), u) for a, n, u in scarica(FILM)]
+    film = scarica(FILM)
+    solo_italia = {u for _, n, u in uno + film if "Ⓖ" in n}
+    film = [(a, pulisci(n), u) for a, n, u in film]
     openit = [(a, pulisci(n), u) for a, n, u in scarica(OPEN)]
     margraz = scarica(MARGRAZ)
     tgr = [v for v in openit if "TGR" in v[1]]
@@ -231,6 +233,9 @@ def main():
         def controlla(voce):
             c, url, _ = voce
             voce[2] = prova(url)
+            if voce[2] == "morto" and (url in solo_italia or c["gruppo"] == "TGR regionali"
+                                       or nel_dominio(urlparse(url).hostname or "", EDITORI)):
+                voce[2] = "bloccato"
             if voce[2] == "morto" and not c.get("url"):
                 for v in cerca_varianti(c["nome"], (margraz, openit, due)):
                     if v != url and prova(v) == "ok":
