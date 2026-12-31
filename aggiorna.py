@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Crea tv-italia.m3u: canali nazionali in ordine, senza doppioni.
+"""Crea tv-italia.m3u: canali italiani in ordine, senza doppioni.
 
 Per ogni canale usa, nell'ordine:
 1. la lista Free-TV/IPTV
 2. la lista iptv-org, ma solo se il video arriva dal server di un editore
 3. l'ultimo indirizzo buono gia' salvato
+
+I canali nuovi della prima lista vengono aggiunti in fondo a canali.json.
 """
 import json, os, re, sys, urllib.request
 from urllib.parse import urlparse
@@ -17,14 +19,14 @@ GUIDA = "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
 MINIMO = 100  # sotto questo numero di voci la lista scaricata e' considerata guasta
 
 # Server che ritrasmettono canali di altri: mai usati.
-VIETATI = ("d3k8wzt41aflvx.cloudfront.net", "viamotionhsi.netplus.ch", "youtube.com", "youtu.be")
+VIETATI = ("d3k8wzt41aflvx.cloudfront.net", "viamotionhsi.netplus.ch", "youtube.com", "youtu.be", "twitch.tv")
 # Server degli editori: gli unici accettati dalla seconda lista.
 EDITORI = ("rai.it", "mediaset.net", "aurora.enhanced.live", "hlslive-web-gcdn-skycdn-it.akamaized.net",
            "hls-live-tv2000.akamaized.net", "supertennix.hiway.media", "radioitaliatv.akamaized.net")
 
 
 def norma(t):
-    return re.sub(r"[^a-z0-9]", "", re.sub(r"[ⒼⓈⓎ]|\(.*?\)|\[.*?\]", "", t).lower())
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"[ⒼⓈⓎⓉ]|\(.*?\)|\[.*?\]", "", t).lower())
 
 
 def nel_dominio(host, domini):
@@ -32,10 +34,10 @@ def nel_dominio(host, domini):
 
 
 def valido(url, solo_editori=False):
-    if not re.fullmatch(r"https://[^\s\"<>]+", url):
+    if not re.fullmatch(r"https?://[^\s\"<>]+", url):
         return False
     host = urlparse(url).hostname or ""
-    if re.fullmatch(r"[\d.]+", host) or nel_dominio(host, VIETATI):
+    if nel_dominio(host, VIETATI):
         return False
     return nel_dominio(host, EDITORI) if solo_editori else True
 
@@ -66,8 +68,51 @@ def scarica(url):
     return voci
 
 
+def pulisci(t):
+    return " ".join(re.sub(r'[ⒼⓈⓎⓉ"]', "", t).split())
+
+
+def gruppo(nome):
+    return "Radio" if re.match(r"(radio|rtl|rds|vintage radio)\b", nome.lower()) else "Locali e altri"
+
+
+def aggiungi_nuovi(canali, voci):
+    """Mette in catalogo i canali mai visti; il numero, una volta dato, non cambia piu'."""
+    nomi = {norma(c["nome"]) for c in canali}
+    numeri = {c["numero"] for c in canali}
+    video = {u for a, n, u in voci if norma(n) in nomi}
+    nuovi = []
+    for a, nome, u in voci:
+        if norma(nome) in nomi or u in video or not valido(u):
+            continue
+        nomi.add(norma(nome))
+        video.add(u)
+        nuovi.append((a, pulisci(nome)))
+    senza = []
+    for a, nome in nuovi:
+        n = a.get("tvg-chno", "")
+        if n.isdigit() and int(n) not in numeri:
+            numeri.add(int(n))
+            canali.append(scheda(int(n), nome, a))
+        else:
+            senza.append((a, nome))
+    # prima quelli che avevano un numero gia' occupato, poi gli altri in ordine alfabetico
+    senza.sort(key=lambda x: (not x[0].get("tvg-chno"), x[1].lower()))
+    prossimo = max([1000] + [n for n in numeri if n > 1000]) + 1
+    for i, (a, nome) in enumerate(senza):
+        canali.append(scheda(prossimo + i, nome, a))
+    canali.sort(key=lambda c: c["numero"])
+    return len(nuovi)
+
+
+def scheda(numero, nome, a):
+    return {"numero": numero, "nome": nome, "gruppo": gruppo(nome),
+            "id": a.get("tvg-id", ""), "logo": a.get("tvg-logo", "")}
+
+
 def main():
-    canali = json.load(open(os.path.join(QUI, "canali.json"), encoding="utf-8"))
+    file_canali = os.path.join(QUI, "canali.json")
+    canali = json.load(open(file_canali, encoding="utf-8"))
     vecchi = {}
     if os.path.exists(USCITA):
         for a, _, u in leggi(open(USCITA, encoding="utf-8").read()):
@@ -77,17 +122,23 @@ def main():
         print("Nessuna fonte disponibile: tengo la lista che c'e' gia'.")
         return 0
 
+    n_nuovi = aggiungi_nuovi(canali, uno)
+    if n_nuovi:
+        print("Canali nuovi:", n_nuovi)
+        with open(file_canali, "w", encoding="utf-8") as f:
+            f.write("[\n" + ",\n".join("  " + json.dumps(c, ensure_ascii=False) for c in canali) + "\n]\n")
+
     righe, conta = [f'#EXTM3U x-tvg-url="{GUIDA}"'], {"lista 1": 0, "lista 2": 0, "salvato": 0}
     for c in canali:
         n, chiave = str(c["numero"]), norma(c["nome"])
         url, da = None, None
         for a, nome, u in uno:
-            if a.get("tvg-chno") == n and norma(nome) == chiave and valido(u):
+            if norma(nome) == chiave and valido(u):
                 url, da = u, "lista 1"
                 break
         if not url:
             for a, nome, u in due:
-                stesso = a.get("tvg-id", "").split("@")[0].lower() == c["id"].lower() or norma(nome) in (chiave, chiave + "hd")
+                stesso = (c["id"] and a.get("tvg-id", "").split("@")[0].lower() == c["id"].lower()) or norma(nome) in (chiave, chiave + "hd")
                 if stesso and valido(u, solo_editori=True):
                     url, da = u, "lista 2"
                     break

@@ -1,6 +1,6 @@
 # TV Italia
 
-Lista dei canali nazionali in chiaro, numerati come sulla TV e senza doppioni.
+Lista dei canali italiani in chiaro, senza doppioni: prima i nazionali numerati come sulla TV, poi (dal 1001) le TV locali e le radio in ordine alfabetico.
 
 Indirizzo da inserire in Kodi o VLC:
 

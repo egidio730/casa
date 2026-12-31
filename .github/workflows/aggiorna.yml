@@ -15,7 +15,7 @@ jobs:
       - run: python3 aggiorna.py
       - name: Salva se è cambiata
         run: |
-          git add tv-italia.m3u
+          git add tv-italia.m3u canali.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
