@@ -1,6 +1,6 @@
 # Canali per categoria
 
-✅ risponde · 🔁 risponde con un indirizzo alternativo · 🔒 visibile solo dall'Italia, il controllo parte dall'estero e non può verificarlo · ❌ non ha risposto, probabilmente è spento
+✅ risponde · 🔁 risponde con un indirizzo alternativo · 🔒 visibile solo dall'Italia, il controllo parte dall'estero e non può verificarlo · ❔ non ha risposto al controllo, da provare · ❌ indirizzo sparito
 
 - [Principali](#principali) (9)
 - [Locali e altri](#locali-e-altri) (321)
@@ -14,7 +14,7 @@
 - [Film](#film) (29)
 - [Serie e show](#serie-e-show) (43)
 - [Cartoni e ragazzi](#cartoni-e-ragazzi) (28)
-- [Documentari e attualità](#documentari-e-attualità) (16)
+- [Documentari e attualità](#documentari-e-attualità) (15)
 - [Sport e motori](#sport-e-motori) (17)
 
 ## Principali
@@ -56,7 +56,7 @@
 | 507 | Class CNBC | ✅ |
 | 701 | UniNettuno University TV | ✅ |
 | 1001 | Peer TV Südtirol | ✅ |
-| 1003 | Sportitalia SOLOCALCIO | ✅ |
+| 1003 | Sportitalia SOLOCALCIO | 🔒 |
 | 1004 | 111 Tv | ✅ |
 | 1005 | 12 Tv Parma | ✅ |
 | 1006 | 4 You Tv | ✅ |
@@ -65,7 +65,7 @@
 | 1009 | Alpauno | ✅ |
 | 1010 | Alto Adige Tv | ✅ |
 | 1011 | Antenna 2 Bergamo | ✅ |
-| 1012 | Antenna 3 Massa | ❌ |
+| 1012 | Antenna 3 Massa | ❔ |
 | 1013 | Antenna 3 Veneto Nord Est | ❌ |
 | 1014 | Antenna Sud | ✅ |
 | 1015 | Antenna Sud Extra | ✅ |
@@ -80,7 +80,7 @@
 | 1024 | ByoBlu | ❌ |
 | 1025 | Cafe Tv 24 | ✅ |
 | 1026 | Calabria tv | ✅ |
-| 1027 | Calabria Uno Tv | ❌ |
+| 1027 | Calabria Uno Tv | ❔ |
 | 1028 | Canale 10 | ✅ |
 | 1029 | Canale 2 | ✅ |
 | 1030 | Canale 21 | ✅ |
@@ -89,7 +89,7 @@
 | 1033 | Canale 74 Sicilia | ❌ |
 | 1034 | Canale 8 Campania | ✅ |
 | 1035 | Canale Italia | ✅ |
-| 1036 | Carina Tv | ❌ |
+| 1036 | Carina Tv | ❔ |
 | 1037 | Casa Italia 53 | ✅ |
 | 1038 | Casa Sanremo Tv | ✅ |
 | 1039 | Castrovillari Tv | ✅ |
@@ -101,7 +101,7 @@
 | 1045 | Delta Tv | ✅ |
 | 1046 | Deluxe 139 | ✅ |
 | 1047 | Di.Tv 80 | ✅ |
-| 1048 | Di.Tv 92 | ❌ |
+| 1048 | Di.Tv 92 | ❔ |
 | 1049 | Digital Tv7 Benevento | ✅ |
 | 1050 | Donna Shopping Tv | ❌ |
 | 1051 | E'live Brescia Tv | ✅ |
@@ -117,10 +117,10 @@
 | 1061 | Extra Tv | ✅ |
 | 1062 | Fano Tv | ✅ |
 | 1063 | Fascino Tv | ✅ |
-| 1064 | FM Tv Marche | ❌ |
-| 1065 | GarganoTv | ❌ |
+| 1064 | FM Tv Marche | ❔ |
+| 1065 | GarganoTv | ❔ |
 | 1066 | Giornale Radio Tv | ✅ |
-| 1067 | Giovanni Paolo Tv | ❌ |
+| 1067 | Giovanni Paolo Tv | ❔ |
 | 1068 | Globo Tv | ✅ |
 | 1069 | Globus Television | ❌ |
 | 1070 | GO-TV Channel | ✅ |
@@ -128,7 +128,7 @@
 | 1072 | GRP Televisione | ✅ |
 | 1073 | GS Channel | ❌ |
 | 1074 | Icaro Tv Rimini | ✅ |
-| 1075 | Idea Plus | ❌ |
+| 1075 | Idea Plus | ❔ |
 | 1076 | Italia 2 Tv | ✅ |
 | 1077 | Italia 7 | ❌ |
 | 1078 | Italia 8 Prestige | ❌ |
@@ -162,7 +162,7 @@
 | 1106 | Nuova TV Nazionale | 🔒 |
 | 1107 | Nuvola Tv | ✅ |
 | 1108 | Odeon 24 | 🔁 |
-| 1109 | Ofanto Tv | ❌ |
+| 1109 | Ofanto Tv | ❔ |
 | 1110 | Onda Novara Tv | ✅ |
 | 1111 | Onda Tv Sicilia | ✅ |
 | 1112 | Onda Web Radio | ✅ |
@@ -180,15 +180,15 @@
 | 1124 | PrimaFREE | ✅ |
 | 1125 | Primantenna Torino | ❌ |
 | 1126 | Primocanale | ✅ |
-| 1127 | Promovideo Tv | ❌ |
+| 1127 | Promovideo Tv | ❔ |
 | 1128 | Quarto Canale Flegreo | ✅ |
 | 1161 | Ran Friul | ✅ |
 | 1162 | RDE Tv | ❌ |
 | 1163 | Reggio Tv | ✅ |
-| 1164 | Rei Tv | 🔁 |
+| 1164 | Rei Tv | ❌ |
 | 1165 | Rete 55 | ✅ |
 | 1166 | Rete 7 Tv | ✅ |
-| 1167 | Rete 8 Sport | ✅ |
+| 1167 | Rete 8 Sport | ❔ |
 | 1168 | Rete 8 | ✅ |
 | 1169 | Rete Biella Tv | ✅ |
 | 1170 | Rete Mia | ✅ |
@@ -196,15 +196,15 @@
 | 1172 | Rete Sole | ✅ |
 | 1173 | Rete Tv Italia | ✅ |
 | 1174 | Rete Veneta | ❌ |
-| 1175 | Roma Tv 82 | ❌ |
+| 1175 | Roma Tv 82 | ❔ |
 | 1176 | Rossini Tv | ✅ |
 | 1177 | RTC Quarta Rete | ❌ |
 | 1178 | RTC Telecalabria | ✅ |
-| 1179 | RTI Calabria | ❌ |
+| 1179 | RTI Calabria | ❔ |
 | 1181 | RTM Manduria | ✅ |
 | 1182 | RTN Napoli | ✅ |
 | 1183 | Rtp Tv | ✅ |
-| 1184 | RTR99 Tv | ❌ |
+| 1184 | RTR99 Tv | ❔ |
 | 1185 | Rttr | ✅ |
 | 1186 | Rtv 38 Toscana | ✅ |
 | 1187 | Sardegna 1 | ❌ |
@@ -213,7 +213,7 @@
 | 1190 | Sicilia 24 Tv | ✅ |
 | 1191 | Sicilia Tv | ❌ |
 | 1192 | Sienatv | ✅ |
-| 1193 | SL 48 Tv | ❌ |
+| 1193 | SL 48 Tv | ❔ |
 | 1194 | Sophia Tv | ✅ |
 | 1195 | ST Europe Channel | ❌ |
 | 1196 | Stiletv | ✅ |
@@ -221,7 +221,7 @@
 | 1198 | Super J Tv | ✅ |
 | 1199 | Super Six | ✅ |
 | 1200 | Supertv | ✅ |
-| 1201 | T9 | ❌ |
+| 1201 | T9 | ❔ |
 | 1202 | Tcf Tv | ✅ |
 | 1203 | Tci | ❌ |
 | 1204 | Teatro Tv | ✅ |
@@ -236,10 +236,10 @@
 | 1213 | Tele Chiara | ✅ |
 | 1214 | Tele Club Italia | 🔒 |
 | 1215 | Tele Cupole | ✅ |
-| 1216 | Tele Estense | ❌ |
+| 1216 | Tele Estense | ❔ |
 | 1217 | Tele Foggia | ✅ |
 | 1218 | Tele Friuli | ✅ |
-| 1219 | Tele Gela | ✅ |
+| 1219 | Tele Gela | ❔ |
 | 1220 | Tele Ischia | ✅ |
 | 1221 | Tele Jonio | ✅ |
 | 1222 | Tele Lacco Ameno | ❌ |
@@ -250,8 +250,8 @@
 | 1227 | Tele Mia | ✅ |
 | 1228 | Tele Mia Extra | ✅ |
 | 1229 | Tele Mistretta | ✅ |
-| 1230 | Tele Molise | ❌ |
-| 1231 | Tele Nord Genova | ❌ |
+| 1230 | Tele Molise | ❔ |
+| 1231 | Tele Nord Genova | ❔ |
 | 1232 | Tele Nostra | ❌ |
 | 1233 | Tele Occidente | ❌ |
 | 1234 | Tele Oltre | ❌ |
@@ -260,7 +260,7 @@
 | 1237 | Tele Pavia | ❌ |
 | 1238 | Tele Pegaso | ❌ |
 | 1239 | Tele Piadena | ✅ |
-| 1240 | Tele Pordenone | ❌ |
+| 1240 | Tele Pordenone | ❔ |
 | 1241 | Tele Quattro Trieste | ❌ |
 | 1242 | Tele Radio Ercolano | ✅ |
 | 1243 | Tele Radio Orte | ❌ |
@@ -271,9 +271,9 @@
 | 1248 | Tele Radio Sciacca | ❌ |
 | 1249 | Tele Ritmo | ✅ |
 | 1250 | Tele Sirio | ❌ |
-| 1251 | Tele Spazio Messina | ❌ |
+| 1251 | Tele Spazio Messina | ❔ |
 | 1252 | Tele Stabia / Gigli TV | ❌ |
-| 1253 | Tele Sud Puglia | ❌ |
+| 1253 | Tele Sud Puglia | ❔ |
 | 1254 | Tele Tricolore | ✅ |
 | 1255 | Tele Tutto | ❌ |
 | 1256 | Tele Tutto 2 | ❌ |
@@ -283,45 +283,45 @@
 | 1260 | Tele8 Tv | ✅ |
 | 1261 | TeleAmbiente | ❌ |
 | 1262 | Telecampione | ❌ |
-| 1263 | Telecittà Padova | ❌ |
-| 1264 | Telecity Lombardia | ❌ |
-| 1265 | Telecity Piemonte | ❌ |
-| 1266 | Telecity Valle D'Aosta | ❌ |
+| 1263 | Telecittà Padova | ❔ |
+| 1264 | Telecity Lombardia | ❔ |
+| 1265 | Telecity Piemonte | ❔ |
+| 1266 | Telecity Valle D'Aosta | ❔ |
 | 1267 | Telecolor | ✅ |
 | 1268 | Telecolore Salerno | ✅ |
 | 1269 | TeleCostaSmeralda | ❌ |
-| 1270 | Telegenova | ❌ |
-| 1271 | Teleiblea | ❌ |
-| 1272 | Teleitalia 41 | ❌ |
-| 1273 | Telejato | ❌ |
+| 1270 | Telegenova | ❔ |
+| 1271 | Teleiblea | ❔ |
+| 1272 | Teleitalia 41 | ❔ |
+| 1273 | Telejato | ❔ |
 | 1274 | Teleleonessa | ✅ |
 | 1275 | TeleMajg | ✅ |
 | 1276 | Telenorba | ✅ |
-| 1277 | Telenova | ❌ |
+| 1277 | Telenova | ❔ |
 | 1278 | Telerama | ✅ |
-| 1279 | TeleRegione | ❌ |
-| 1280 | TeleRegione Color | ❌ |
+| 1279 | TeleRegione | ❔ |
+| 1280 | TeleRegione Color | ❔ |
 | 1281 | TeleRegione Live | ❌ |
 | 1282 | TeleRent 7Gold | ❌ |
 | 1283 | Telereporter | ❌ |
 | 1284 | TeleRomaDue | ✅ |
 | 1285 | Teleromagna | ✅ |
 | 1286 | Teleromagna 24 | ✅ |
-| 1287 | Telesud Trapani | ❌ |
+| 1287 | Telesud Trapani | ❔ |
 | 1288 | Telesveva | 🔁 |
 | 1289 | Teleuniverso | ✅ |
-| 1290 | Televallo Trapani | ❌ |
+| 1290 | Televallo Trapani | ❔ |
 | 1291 | TG Norba 24 | ✅ |
 | 1292 | TLT Molise | ✅ |
 | 1293 | Top Calcio 24 | 🔒 |
 | 1294 | TRC Santeramo | ✅ |
 | 1295 | Tremedia Tv | 🔒 |
-| 1296 | Trentino Tv | ❌ |
+| 1296 | Trentino Tv | ❔ |
 | 1297 | TRL Tele Radio Leo | ✅ |
 | 1298 | TSD Tv Arezzo(Tele San Domenico) | ✅ |
 | 1299 | Tuscia Sabina 2000Tv | ✅ |
 | 1300 | Tv 12 | ❌ |
-| 1301 | Tv Campi Flegrei | ❌ |
+| 1301 | Tv Campi Flegrei | ❔ |
 | 1302 | Tv Luna Napoli | ✅ |
 | 1303 | Tv Prato | ✅ |
 | 1304 | Tv Qui Modena | ✅ |
@@ -330,7 +330,7 @@
 | 1307 | Tva Vicenza | ✅ |
 | 1308 | TVL (TV Libera Pistoia) | ✅ |
 | 1309 | Tvm Palermo | ❌ |
-| 1310 | Tvr Xenon | ❌ |
+| 1310 | Tvr Xenon | ❔ |
 | 1311 | Tvrs Tv | ✅ |
 | 1312 | Umbria Tv | ✅ |
 | 1313 | Umbria+ TRT | ❌ |
@@ -344,13 +344,13 @@
 | 1321 | Video Regione Sicilia | ✅ |
 | 1322 | Video Star Tv Sicilia | ❌ |
 | 1323 | Video Touring Tv | ❌ |
-| 1324 | Videolina | ❌ |
+| 1324 | Videolina | ❔ |
 | 1325 | Videonovara | ✅ |
 | 1326 | Videotelecarnia | ✅ |
 | 1328 | Vuemme Tv | ❌ |
-| 1329 | Webcom Tv | ❌ |
+| 1329 | Webcom Tv | ❔ |
 | 1330 | WLTV | ❌ |
-| 1331 | Yvii Tv | ❌ |
+| 1331 | Yvii Tv | ❔ |
 | 1332 | Zerouno Tv Music | ❌ |
 | 1333 | Zerouno Tv News | ❌ |
 | 1334 | è Tv Marche | ❌ |
@@ -639,7 +639,6 @@
 | 3104 | Humanity Documentari | ❌ |
 | 3105 | Fashion TV | ❌ |
 | 3106 | Forensic Files | ✅ |
-| 3107 | Euronews | ✅ |
 | 3108 | CBS News | ✅ |
 | 3109 | Cucina | ✅ |
 | 3110 | Real life | ✅ |
@@ -654,7 +653,7 @@
 
 | Numero | Canale | Stato |
 |---|---|---|
-| 3117 | Sportitalia LIVE24 | 🔒 |
+| 3117 | Sportitalia LIVE24 | ❔ |
 | 3118 | Sport2U | ✅ |
 | 3119 | The Boat Show | ❌ |
 | 3120 | Motor1TV | ❌ |
