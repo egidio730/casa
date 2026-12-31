@@ -11,13 +11,15 @@ concurrency: aggiorna
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - run: python3 aggiorna.py
+        env:
+          VERIFICA: "1"
       - name: Salva se è cambiata
         run: |
-          git add tv-italia.m3u canali.json
+          git add tv-italia.m3u canali.json CANALI.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

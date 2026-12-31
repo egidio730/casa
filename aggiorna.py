@@ -8,18 +8,23 @@ Se in canali.json un canale ha "url", usa quello. Altrimenti, nell'ordine:
 
 I canali nuovi della prima lista vengono aggiunti in fondo a canali.json.
 """
-import json, os, re, sys, urllib.request
-from urllib.parse import urlparse
+import json, os, re, sys, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urljoin, urlparse
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 USCITA = os.path.join(QUI, "tv-italia.m3u")
 FONTE_1 = os.environ.get("FONTE_1", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_italy.m3u8")
 FONTE_2 = os.environ.get("FONTE_2", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it.m3u")
+FILM = "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_vod_it.m3u8"
+OPEN = "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/OpenIPTVItaly.m3u"
+MARGRAZ = "https://raw.githubusercontent.com/MarGraz/canali-tv/refs/heads/main/iptvitaplus.m3u"
 GUIDA = "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
 MINIMO = 100  # sotto questo numero di voci la lista scaricata e' considerata guasta
 
 # Server che ritrasmettono canali di altri: mai usati.
-VIETATI = ("d3k8wzt41aflvx.cloudfront.net", "viamotionhsi.netplus.ch", "youtube.com", "youtu.be", "twitch.tv")
+VIETATI = ("d3k8wzt41aflvx.cloudfront.net", "viamotionhsi.netplus.ch", "youtube.com", "youtu.be", "twitch.tv",
+           "cdn-redge.media", "team-tv.co", "ilglobotv-live.akamaized.net", "smplu.link", "tinyurl.com")
 # Server degli editori: gli unici accettati dalla seconda lista.
 EDITORI = ("rai.it", "mediaset.net", "aurora.enhanced.live", "hlslive-web-gcdn-skycdn-it.akamaized.net",
            "hls-live-tv2000.akamaized.net", "supertennix.hiway.media", "radioitaliatv.akamaized.net")
@@ -69,7 +74,52 @@ def scarica(url):
 
 
 def pulisci(t):
-    return " ".join(re.sub(r'[ⒼⓈⓎⓉ"]', "", t).split())
+    return " ".join(re.sub(r'[ⒼⓈⓎⓉ"]| – Pluto TV$', "", t).split())
+
+
+BROWSER = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15"}
+
+
+def apri(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=BROWSER), timeout=12) as risposta:
+        return risposta.geturl(), risposta.read(300000).decode("utf-8", "replace")
+
+
+def prova(url):
+    """ok = risponde e ha video; bloccato = rifiuta (forse perche' siamo all'estero); morto = non c'e' piu'."""
+    esito = "morto"
+    for _ in range(2):
+        try:
+            finale, testo = apri(url)
+            if "<MPD" in testo:
+                return "ok"
+            if "#EXTM3U" not in testo:
+                continue
+            righe = [x.strip() for x in testo.splitlines()]
+            if "#EXTINF" in testo:
+                return "ok"
+            figli = [x for x in righe if x and not x.startswith("#")]
+            if figli and "#EXTINF" in apri(urljoin(finale, figli[0]))[1]:
+                return "ok"
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 451):
+                esito = "bloccato"
+        except Exception:
+            pass
+    return esito
+
+
+def cerca_varianti(nome, liste):
+    """Altri indirizzi per lo stesso canale, senza server sconosciuti o link provvisori."""
+    chiave, trovati = re.sub("hd$", "", norma(nome)), []
+    for voci in liste:
+        for _, n, u in voci:
+            host = urlparse(u).hostname or ""
+            if (re.sub("hd$", "", norma(n)) == chiave and valido(u) and u not in trovati
+                    and not re.fullmatch(r"[\d.]+", host)
+                    and not re.search(r"chunklist|mono\.m3u8|\.mpd|[?&](sec|token|jwt)=", u)):
+                trovati.append(u)
+    return trovati
 
 
 def gruppo(nome):
@@ -105,6 +155,24 @@ def aggiungi_nuovi(canali, voci):
     return len(nuovi)
 
 
+def scrivi_stato(scelti):
+    segni = {"ok": "✅", "ok (variante)": "🔁", "bloccato": "🔒", "morto": "❌"}
+    gruppi = {}
+    for c, _, esito in scelti:
+        gruppi.setdefault(c["gruppo"], []).append((c, esito))
+    t = ["# Canali per categoria", "",
+         "✅ risponde · 🔁 risponde con un indirizzo alternativo · 🔒 rifiuta il controllo fatto dall'estero, "
+         "dall'Italia può funzionare · ❌ non risponde", ""]
+    t += [f"- [{g}](#{re.sub(r'[^a-z0-9 -]', '', g.lower()).replace(' ', '-')}) ({len(v)})" for g, v in gruppi.items()]
+    for g, v in gruppi.items():
+        t += ["", f"## {g}", "", "| Numero | Canale | Stato |", "|---|---|---|"]
+        t += [f"| {c['numero']} | {c['nome']} | {segni[e]} |" for c, e in v]
+    with open(os.path.join(QUI, "CANALI.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(t) + "\n")
+    for e in segni:
+        print(f"{e}: {sum(x[2] == e for x in scelti)}")
+
+
 def scheda(numero, nome, a):
     return {"numero": numero, "nome": nome, "gruppo": gruppo(nome),
             "id": a.get("tvg-id", ""), "logo": a.get("tvg-logo", "")}
@@ -118,6 +186,10 @@ def main():
         for a, _, u in leggi(open(USCITA, encoding="utf-8").read()):
             vecchi[a.get("tvg-chno")] = u
     uno, due = scarica(FONTE_1), scarica(FONTE_2)
+    film = [(a, pulisci(n), u) for a, n, u in scarica(FILM)]
+    openit = [(a, pulisci(n), u) for a, n, u in scarica(OPEN)]
+    margraz = scarica(MARGRAZ)
+    tgr = [v for v in openit if "TGR" in v[1]]
     if not uno and not due:
         print("Nessuna fonte disponibile: tengo la lista che c'e' gia'.")
         return 0
@@ -128,12 +200,14 @@ def main():
         with open(file_canali, "w", encoding="utf-8") as f:
             f.write("[\n" + ",\n".join("  " + json.dumps(c, ensure_ascii=False) for c in canali) + "\n]\n")
 
-    righe, conta = [f'#EXTM3U x-tvg-url="{GUIDA}"'], {"lista 1": 0, "lista 2": 0, "salvato": 0, "a mano": 0}
+    scelti, conta = [], {"lista 1": 0, "lista 2": 0, "salvato": 0, "a mano": 0}
     for c in canali:
+        if c.get("nascosto"):
+            continue
         n, chiave = str(c["numero"]), norma(c["nome"])
         # "url" scritto a mano in canali.json: vince su tutto
         url, da = (c["url"], "a mano") if c.get("url") else (None, None)
-        for a, nome, u in uno if not url else []:
+        for a, nome, u in uno + tgr + film if not url else []:
             if norma(nome) == chiave and valido(u):
                 url, da = u, "lista 1"
                 break
@@ -151,11 +225,28 @@ def main():
         if da != "lista 1":
             print(f"{n} {c['nome']}: preso da {da}")
         conta[da] += 1
+        scelti.append([c, url, "non provato"])
+
+    if os.environ.get("VERIFICA"):
+        def controlla(voce):
+            c, url, _ = voce
+            voce[2] = prova(url)
+            if voce[2] == "morto" and not c.get("url"):
+                for v in cerca_varianti(c["nome"], (margraz, openit, due)):
+                    if v != url and prova(v) == "ok":
+                        voce[1], voce[2] = v, "ok (variante)"
+                        break
+        with ThreadPoolExecutor(40) as gruppo_lavoro:
+            list(gruppo_lavoro.map(controlla, scelti))
+        scrivi_stato(scelti)
+
+    righe = [f'#EXTM3U x-tvg-url="{GUIDA}"']
+    for c, url, _ in scelti:
         righe.append(f'#EXTINF:-1 tvg-name="{c["nome"]}" tvg-logo="{c["logo"]}" tvg-id="{c["id"]}" '
-                     f'tvg-chno="{n}" group-title="{c["gruppo"]}",{c["nome"]}')
+                     f'tvg-chno="{c["numero"]}" group-title="{c["gruppo"]}",{c["nome"]}')
         righe.append(url)
-    if (len(righe) - 1) // 2 < len(vecchi):
-        print("La nuova lista avrebbe meno canali: tengo quella vecchia.")
+    if (len(righe) - 1) // 2 < len(vecchi) * 0.8:
+        print("La nuova lista avrebbe molti canali in meno: tengo quella vecchia.")
         return 1
     with open(USCITA, "w", encoding="utf-8") as f:
         f.write("\n".join(righe) + "\n")
