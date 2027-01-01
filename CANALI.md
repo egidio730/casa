@@ -55,7 +55,7 @@
 | 507 | Class CNBC | ✅ |
 | 701 | UniNettuno University TV | ✅ |
 | 1001 | Peer TV Südtirol | ✅ |
-| 1003 | Sportitalia SOLOCALCIO | 🔒 |
+| 1003 | Sportitalia SOLOCALCIO | ✅ |
 | 1004 | 111 Tv | ✅ |
 | 1005 | 12 Tv Parma | ✅ |
 | 1006 | 4 You Tv | ✅ |
@@ -157,7 +157,7 @@
 | 1102 | News24 City | ❌ |
 | 1103 | NTI Canale 271 | ✅ |
 | 1104 | Nuova Tv 1 | ✅ |
-| 1105 | Nuova Tv 2 | ❌ |
+| 1105 | Nuova Tv 2 | ✅ |
 | 1106 | Nuova TV Nazionale | 🔒 |
 | 1107 | Nuvola Tv | ✅ |
 | 1108 | Odeon 24 | 🔁 |
@@ -184,11 +184,11 @@
 | 1161 | Ran Friul | ✅ |
 | 1162 | RDE Tv | ❌ |
 | 1163 | Reggio Tv | ✅ |
-| 1164 | Rei Tv | 🔁 |
+| 1164 | Rei Tv | ❌ |
 | 1165 | Rete 55 | ✅ |
 | 1166 | Rete 7 Tv | ✅ |
 | 1167 | Rete 8 Sport | ✅ |
-| 1168 | Rete 8 | ✅ |
+| 1168 | Rete 8 | ❔ |
 | 1169 | Rete Biella Tv | ✅ |
 | 1170 | Rete Mia | ✅ |
 | 1171 | Rete Oro Tv | ✅ |
@@ -279,7 +279,7 @@
 | 1257 | Tele Tutto 24 | ❌ |
 | 1258 | Tele Venezia | ❌ |
 | 1259 | Tele Video Agrigento (T.V.A.) | ❌ |
-| 1260 | Tele8 Tv | ✅ |
+| 1260 | Tele8 Tv | ❌ |
 | 1261 | TeleAmbiente | ❌ |
 | 1262 | Telecampione | ❌ |
 | 1263 | Telecittà Padova | ❔ |
@@ -489,7 +489,7 @@
 
 | Numero | Canale | Stato |
 |---|---|---|
-| 2002 | Rai 3 TGR Piemonte | 🔒 |
+| 2002 | Rai 3 TGR Piemonte | ✅ |
 
 ## Film
 
