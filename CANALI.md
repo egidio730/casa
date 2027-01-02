@@ -3,7 +3,7 @@
 ✅ risponde · 🔁 risponde con un indirizzo alternativo · 🔒 visibile solo dall'Italia, il controllo parte dall'estero e non può verificarlo · ❔ non ha risposto al controllo, da provare · ❌ indirizzo sparito
 
 - [Principali](#principali) (9)
-- [Locali e altri](#locali-e-altri) (321)
+- [Locali e altri](#locali-e-altri) (324)
 - [Intrattenimento](#intrattenimento) (28)
 - [Musica](#musica) (19)
 - [Bambini](#bambini) (5)
@@ -39,6 +39,7 @@
 | 12 | TGS Telegiornale di Sicilia | ✅ |
 | 13 | TRG Media | ❌ |
 | 15 | Tele Granducato | ✅ |
+| 63 | IlSole24OreTV | ✅ |
 | 84 | AM Terni Television | ✅ |
 | 85 | TSN Tele Sondrio News | ✅ |
 | 86 | TRSP Tele Radio San Pietro | ✅ |
@@ -55,7 +56,7 @@
 | 507 | Class CNBC | ✅ |
 | 701 | UniNettuno University TV | ✅ |
 | 1001 | Peer TV Südtirol | ✅ |
-| 1003 | Sportitalia SOLOCALCIO | ✅ |
+| 1003 | Sportitalia SOLOCALCIO | 🔒 |
 | 1004 | 111 Tv | ✅ |
 | 1005 | 12 Tv Parma | ✅ |
 | 1006 | 4 You Tv | ✅ |
@@ -155,18 +156,18 @@
 | 1100 | Minformo Tv | ❌ |
 | 1101 | Motori Tv | ✅ |
 | 1102 | News24 City | ❌ |
-| 1103 | NTI Canale 271 | ✅ |
-| 1104 | Nuova Tv 1 | ✅ |
-| 1105 | Nuova Tv 2 | ✅ |
+| 1103 | NTI Canale 271 | ❔ |
+| 1104 | Nuova Tv 1 | ❌ |
+| 1105 | Nuova Tv 2 | ❌ |
 | 1106 | Nuova TV Nazionale | 🔒 |
-| 1107 | Nuvola Tv | ✅ |
+| 1107 | Nuvola Tv | ❌ |
 | 1108 | Odeon 24 | 🔁 |
 | 1109 | Ofanto Tv | ❔ |
 | 1110 | Onda Novara Tv | ✅ |
 | 1111 | Onda Tv Sicilia | ✅ |
 | 1112 | Onda Web Radio | ✅ |
 | 1113 | Ora Tv | ❌ |
-| 1114 | Orler Tv | ✅ |
+| 1114 | Orler Tv | ❔ |
 | 1115 | Otto Channel | 🔒 |
 | 1116 | Padre Pio Tv | ✅ |
 | 1117 | Paradise Tv | 🔒 |
@@ -187,8 +188,8 @@
 | 1164 | Rei Tv | ❌ |
 | 1165 | Rete 55 | ✅ |
 | 1166 | Rete 7 Tv | ✅ |
-| 1167 | Rete 8 Sport | ✅ |
-| 1168 | Rete 8 | ❔ |
+| 1167 | Rete 8 Sport | ❔ |
+| 1168 | Rete 8 | ✅ |
 | 1169 | Rete Biella Tv | ✅ |
 | 1170 | Rete Mia | ✅ |
 | 1171 | Rete Oro Tv | ✅ |
@@ -197,8 +198,8 @@
 | 1174 | Rete Veneta | ❌ |
 | 1175 | Roma Tv 82 | ❔ |
 | 1176 | Rossini Tv | ✅ |
-| 1177 | RTC Quarta Rete | ❌ |
-| 1178 | RTC Telecalabria | ✅ |
+| 1177 | RTC Quarta Rete | ✅ |
+| 1178 | RTC Telecalabria | ❔ |
 | 1179 | RTI Calabria | ❔ |
 | 1181 | RTM Manduria | ✅ |
 | 1182 | RTN Napoli | ✅ |
@@ -215,7 +216,7 @@
 | 1193 | SL 48 Tv | ❔ |
 | 1194 | Sophia Tv | ✅ |
 | 1195 | ST Europe Channel | ❌ |
-| 1196 | Stiletv | ✅ |
+| 1196 | Stiletv | ❔ |
 | 1197 | Studio 100 | ✅ |
 | 1198 | Super J Tv | ✅ |
 | 1199 | Super Six | ✅ |
@@ -228,7 +229,7 @@
 | 1206 | Tele Abruzzo Tv | ✅ |
 | 1207 | Tele Acras | ✅ |
 | 1208 | Tele Arena | 🔁 |
-| 1209 | Tele Bari | ✅ |
+| 1209 | Tele Bari | ❔ |
 | 1210 | Tele Belluno | ✅ |
 | 1211 | Tele Boario | ✅ |
 | 1212 | Tele Bruzzano | ✅ |
@@ -247,7 +248,7 @@
 | 1225 | Tele Liguria Sud | 🔁 |
 | 1226 | Tele Mantova | ✅ |
 | 1227 | Tele Mia | ✅ |
-| 1228 | Tele Mia Extra | ✅ |
+| 1228 | Tele Mia Extra | ❌ |
 | 1229 | Tele Mistretta | ✅ |
 | 1230 | Tele Molise | ❔ |
 | 1231 | Tele Nord Genova | ❔ |
@@ -279,7 +280,7 @@
 | 1257 | Tele Tutto 24 | ❌ |
 | 1258 | Tele Venezia | ❌ |
 | 1259 | Tele Video Agrigento (T.V.A.) | ❌ |
-| 1260 | Tele8 Tv | ❌ |
+| 1260 | Tele8 Tv | ✅ |
 | 1261 | TeleAmbiente | ❌ |
 | 1262 | Telecampione | ❌ |
 | 1263 | Telecittà Padova | ❔ |
@@ -322,7 +323,7 @@
 | 1300 | Tv 12 | ❌ |
 | 1301 | Tv Campi Flegrei | ❔ |
 | 1302 | Tv Luna Napoli | ✅ |
-| 1303 | Tv Prato | ✅ |
+| 1303 | Tv Prato | ❌ |
 | 1304 | Tv Qui Modena | ✅ |
 | 1305 | Tv Uno | ❌ |
 | 1306 | Tv Yes | ❌ |
@@ -355,6 +356,8 @@
 | 1334 | è Tv Marche | ❌ |
 | 1335 | è Tv Rete7 | ❌ |
 | 1336 | è Tv Umbria | ❌ |
+| 3147 | BIKE Channel | ✅ |
+| 3148 | Club TV | ✅ |
 
 ## Intrattenimento
 
@@ -457,7 +460,7 @@
 | 1133 | Radio Birikina Tv | ✅ |
 | 1134 | Radio Bruno Tv | ✅ |
 | 1135 | Radio Delta 1 TV | ✅ |
-| 1136 | Radio Digiesse TV | ✅ |
+| 1136 | Radio Digiesse TV | ❔ |
 | 1137 | Radio Ibiza | ✅ |
 | 1138 | Radio Iglesias Visual Radio | ❌ |
 | 1139 | Radio Immagine Tv | ✅ |

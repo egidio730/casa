@@ -51,6 +51,7 @@
   {"numero": 60, "nome": "Sportitalia Plus", "gruppo": "Sport", "id": "Sportitalia.it", "logo": "https://i.imgur.com/hu56Ya5.png"},
   {"numero": 61, "nome": "Travel TV", "gruppo": "Intrattenimento", "id": "TravelTV.it", "logo": "https://i.imgur.com/aXAUyLN.png"},
   {"numero": 62, "nome": "Donna TV", "gruppo": "Intrattenimento", "id": "DonnaTV.it", "logo": "https://i.imgur.com/Aa1Abme.png"},
+  {"numero": 63, "nome": "IlSole24OreTV", "gruppo": "Locali e altri", "id": "IlSole24OreTV.it", "logo": "https://i.imgur.com/aSLZyml.png"},
   {"numero": 64, "nome": "SuperTennis", "gruppo": "Sport", "id": "SuperTennis.it", "logo": "https://i.imgur.com/GzsPlbX.png"},
   {"numero": 65, "nome": "Alma TV", "gruppo": "Intrattenimento", "id": "AlmaTV.it", "logo": "https://i.imgur.com/Y8JiDwN.png"},
   {"numero": 66, "nome": "Radio 105 TV", "gruppo": "Musica", "id": "Radio105TV.it", "logo": "https://i.imgur.com/3NiLKvj.png"},
@@ -583,5 +584,7 @@
   {"numero": 3143, "nome": "VH1+ Rock!", "gruppo": "Musica", "id": "", "logo": "https://i.imgur.com/P1OCuFl.png"},
   {"numero": 3144, "nome": "VH1+ Canzoni Italiane", "gruppo": "Musica", "id": "", "logo": "https://i.imgur.com/fpQBKP2.png"},
   {"numero": 3145, "nome": "VH1+ Hip Hop & Rap", "gruppo": "Musica", "id": "", "logo": "https://i.imgur.com/k1zQpiO.png"},
-  {"numero": 3146, "nome": "K-Pop", "gruppo": "Musica", "id": "", "logo": "https://i.imgur.com/9Vp4rx2.png"}
+  {"numero": 3146, "nome": "K-Pop", "gruppo": "Musica", "id": "", "logo": "https://i.imgur.com/9Vp4rx2.png"},
+  {"numero": 3147, "nome": "BIKE Channel", "gruppo": "Locali e altri", "id": "Bike.it", "logo": "https://i.imgur.com/4IzVSQI.png"},
+  {"numero": 3148, "nome": "Club TV", "gruppo": "Locali e altri", "id": "ClubTV.it", "logo": "https://i.imgur.com/Kbt9TIY.png"}
 ]
